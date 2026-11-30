@@ -113,6 +113,8 @@ This page focuses on comparing the performance of individual restaurant location
 * Which branch is the most profitable?
 * Are some branches generating high revenue but lower margins?
 * Which locations need operational or commercial improvements?
+
+![Dashboard](Branch.png)
   
 ## Page 3: Product Performance
 This page examines the performance of individual menu items and product categories.It helps management understand what customers are buying and which products contribute most to business performance.
@@ -138,7 +140,9 @@ This page examines the performance of individual menu items and product categori
 * Which categories contribute most to total sales?
 * Which products may require pricing or menu adjustments?
 
- Page 4: Customer Analysis
+![Dashboard](Product.png)
+
+ ## Page 4: Customer Analysis
 
 This page focuses on understanding customer purchasing behaviour and identifying opportunities to improve customer retention.
 
@@ -171,7 +175,9 @@ Rather than looking at customers simply as individual transactions, the analysis
 * Is the restaurant retaining its customers?
 * Are a small number of customers responsible for a large proportion of revenue?
 
-##Page 5: Operations & Time Analysis
+![Dashboard](Customers.png)
+
+## Page 5: Operations & Time Analysis
 
 This page investigates when customers place orders and how the restaurant performs operationally.
 
@@ -202,3 +208,5 @@ Understanding demand patterns helps management plan staffing, kitchen capacity, 
 * When does the restaurant experience lower demand?
 * Are cancellations occurring more frequently during certain periods?
 * How should staffing and operational resources be distributed?
+
+![Dashboard](Operations.png)
