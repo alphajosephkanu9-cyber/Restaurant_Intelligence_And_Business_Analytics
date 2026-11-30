@@ -49,3 +49,5 @@ Before analysis, the datasets were inspected and prepared to improve data qualit
 * Preparing the data for SQL analysis and Power BI reporting.
 
 Original data was preserved while separate working copies were used for cleaning and transformation.
+
+![Dashboard Preview]("C:\Users\alpha\Pictures\Screenshots\Screenshot 2026-11-30 174231.png")
