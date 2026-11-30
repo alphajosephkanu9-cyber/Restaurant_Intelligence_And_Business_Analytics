@@ -130,7 +130,7 @@ This page examines the performance of individual menu items and product categori
 * Category contribution to revenue.
 * Gross profit margin by category.
 * Product profitability comparison.
-### **Business Questions Answered**
+## Business Questions Answered
 
 * Which products are the most popular?
 * Which products generate the highest revenue?
@@ -138,7 +138,7 @@ This page examines the performance of individual menu items and product categori
 * Which categories contribute most to total sales?
 * Which products may require pricing or menu adjustments?
 
-### **Page 4: Customer Analysis**
+ Page 4: Customer Analysis
 
 This page focuses on understanding customer purchasing behaviour and identifying opportunities to improve customer retention.
 
@@ -171,7 +171,7 @@ Rather than looking at customers simply as individual transactions, the analysis
 * Is the restaurant retaining its customers?
 * Are a small number of customers responsible for a large proportion of revenue?
 
-### **Page 5: Operations & Time Analysis**
+##Page 5: Operations & Time Analysis
 
 This page investigates when customers place orders and how the restaurant performs operationally.
 
