@@ -50,4 +50,7 @@ Before analysis, the datasets were inspected and prepared to improve data qualit
 
 Original data was preserved while separate working copies were used for cleaning and transformation.
 
+![Dashboard](<img width="1920" height="1020" alt="Screenshot 2026-11-30 174231" src="https://github.com/user-attachments/assets/d6934f88-29da-4bd3-b35d-ac4fb6d7a193" />
+)
+
 
