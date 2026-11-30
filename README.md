@@ -90,3 +90,4 @@ This page provides management with a high-level understanding of the restaurant'
 * Which branches contribute most to total revenue?
 * What is the overall order completion rate?
 
+![Dashboard](Executive.png)
