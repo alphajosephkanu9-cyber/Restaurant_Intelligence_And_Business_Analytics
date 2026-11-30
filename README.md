@@ -91,3 +91,114 @@ This page provides management with a high-level understanding of the restaurant'
 * What is the overall order completion rate?
 
 ![Dashboard](Executive.png)
+
+## Page 2: Branch Performance
+This page focuses on comparing the performance of individual restaurant locations.It helps management understand whether all branches are performing equally and which locations deserve additional attention.
+
+## Key Metrics:
+* Revenue by Branch
+* Gross Profit by Branch
+* Gross Profit Margin by Branch
+* Total Orders by Branch
+* Average Order Value by Branch
+## Visualizations:
+* Branch revenue ranking.
+* Branch profitability comparison.
+* Revenue contribution by location.
+* Branch performance comparison.
+* Branch performance by order type.
+* Order status distribution across branches.
+## Business Questions Answered:
+* Which branch generates the highest revenue?
+* Which branch is the most profitable?
+* Are some branches generating high revenue but lower margins?
+* Which locations need operational or commercial improvements?
+  
+## Page 3: Product Performance
+This page examines the performance of individual menu items and product categories.It helps management understand what customers are buying and which products contribute most to business performance.
+
+## Key Metrics:
+* Top-Selling Product
+* Top Revenue-Generating Product
+* Units Sold
+* Revenue by Category
+* Gross Profit by Product
+## Visualizations:
+* Top products by revenue.
+* Top products by quantity sold.
+* Top products by gross profit.
+* Category contribution to revenue.
+* Gross profit margin by category.
+* Product profitability comparison.
+### **Business Questions Answered**
+
+* Which products are the most popular?
+* Which products generate the highest revenue?
+* Are the best-selling products also the most profitable?
+* Which categories contribute most to total sales?
+* Which products may require pricing or menu adjustments?
+
+### **Page 4: Customer Analysis**
+
+This page focuses on understanding customer purchasing behaviour and identifying opportunities to improve customer retention.
+
+Rather than looking at customers simply as individual transactions, the analysis investigates their relationship with the restaurant over time.
+
+#### **Key Metrics**
+
+* Total Customers
+* Active Customers
+* New Customers
+* Repeat Customer Rate
+* Average Orders per Customer
+* Customer Lifetime Value
+
+#### **Visualizations**
+
+* Customer purchasing frequency segmentation.
+* Customer revenue contribution.
+* One-time versus returning customers.
+* Customer order frequency.
+* Top customer contribution to revenue.
+* Customer purchasing behaviour.
+
+#### **Business Questions Answered**
+
+* How many customers are actively purchasing?
+* How many customers are returning?
+* How frequently do customers place orders?
+* Which customer segments contribute most to revenue?
+* Is the restaurant retaining its customers?
+* Are a small number of customers responsible for a large proportion of revenue?
+
+### **Page 5: Operations & Time Analysis**
+
+This page investigates when customers place orders and how the restaurant performs operationally.
+
+Understanding demand patterns helps management plan staffing, kitchen capacity, and daily operations more effectively.
+
+#### **Key Metrics**
+
+* Total Orders
+* Completed Orders
+* Cancelled Orders
+* Cancellation Rate
+* Refund Rate
+* Average Orders per Hour
+
+#### **Visualizations**
+
+* Orders by weekday.
+* Orders by hour.
+* Weekday and hour heatmap.
+* Order type distribution.
+* Order status analysis.
+* Daily and monthly order trends.
+
+#### **Business Questions Answered**
+
+* Which days experience the highest demand?
+* What are the busiest hours?
+* When does the restaurant experience lower demand?
+* Are cancellations occurring more frequently during certain periods?
+* How should staffing and operational resources be distributed?
