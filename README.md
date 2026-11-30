@@ -52,4 +52,15 @@ Original data was preserved while separate working copies were used for cleaning
 
 ![Dashboard](Dashboard.png)
 
+## Data Modelling and Relationships
+After preparing the data, the next step was to organize it into a data model in Power BI.The purpose of data modelling is to establish how different datasets connect to one another.This allows information from different tables to work together when calculating KPIs and creating interactive reports.The project follows a relational modelling approach, using the sales/orders table as the central transactional table.
+## Main Relationships
+To enable accurate multi-dimensional filtering across sales, customers, menu items, and store locations, the dataset was structured into a relational data model in Power BI connecting five core tables:
+
+* **Orders to Order_details (One-to-Many `1:*`):** Each customer order (`Order_id`) can contain multiple line-item entries (`Detail_id`), allowing granular analysis of item quantities, discounts, sales revenue, and profit per transaction.
+* **Products to Order_details (One-to-Many `1:*`):** Links each menu item (`Product_ID`) to its corresponding order line items, enabling category-level sales, pricing, and profitability comparisons.
+* **Branches to Orders (One-to-Many `1:*`):** Connects each restaurant branch (`branch_id`) to all orders placed at that location, supporting regional and store-level performance tracking.
+* **Branches to Customers (One-to-Many `1:*`):** Associates customers with their primary branch location (`branch_id`).
+* **Customers to Orders (Inactive One-to-Many `1:*`):** Maps each customer (`Customer_ID`) to their order history. This relationship is kept inactive (indicated by the dotted line) to prevent circular filter ambiguity with the `Branches` table, and can be activated dynamically in DAX measures using `USERELATIONSHIP()` when analyzing customer-level purchasing behavior.
+
 
