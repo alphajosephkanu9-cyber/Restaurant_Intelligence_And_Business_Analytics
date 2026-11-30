@@ -210,3 +210,44 @@ Understanding demand patterns helps management plan staffing, kitchen capacity, 
 * How should staffing and operational resources be distributed?
 
 ![Dashboard](Operations.png)
+
+## Business Recommendations
+
+The purpose of the analysis is not simply to present numbers but to help restaurant management identify opportunities and make better decisions.
+
+The following are the main areas where the analysis can support business improvement:
+
+### **1. Improve Menu Performance**
+
+* Use product and category performance to identify popular and profitable menu items.
+* Give greater attention to products that contribute strongly to both revenue and gross profit.
+* Review products that consistently generate weak financial returns and investigate whether their pricing, ingredient costs, or menu positioning should be adjusted.
+
+### **2. Strengthen Customer Retention**
+
+* Use customer frequency and repeat-purchase analysis to identify customers who purchase regularly and those who have stopped returning.
+* Develop loyalty initiatives and targeted promotions to encourage repeat purchases.
+* Focus on building long-term customer relationships rather than depending entirely on acquiring new customers.
+
+### **3. Improve Branch Performance**
+
+* Compare revenue, order volume, and gross profit across locations.
+* Investigate why certain branches outperform others and identify operational practices that could be adopted across the business.
+* Provide additional operational attention and support to branches with consistently weaker performance.
+
+### **4. Optimize Staffing and Operations**
+
+* Use weekday and hourly order patterns to understand periods of high and low demand.
+* Allocate employees and kitchen resources according to expected customer demand.
+* Reduce unnecessary staffing costs during quiet periods while maintaining adequate service capacity during peak hours.
+
+### **5. Review Discount Strategies**
+
+* Evaluate the profitability of different discount levels before introducing promotional campaigns.
+* Avoid relying on discounts simply to increase order volume.
+* Prioritize promotions that generate additional sales while maintaining acceptable profit margins.
+
+### **6. Monitor Business Performance Regularly**
+
+* Use the executive dashboard to monitor important KPIs and identify changes in performance.
+* Maintain regular monitoring so management can recognize emerging problems early and respond before they negatively affect the business.
