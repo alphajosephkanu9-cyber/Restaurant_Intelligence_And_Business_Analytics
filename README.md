@@ -63,4 +63,4 @@ To enable accurate multi-dimensional filtering across sales, customers, menu ite
 * **Branches to Customers (One-to-Many `1:*`):** Associates customers with their primary branch location (`branch_id`).
 * **Customers to Orders (Inactive One-to-Many `1:*`):** Maps each customer (`Customer_ID`) to their order history. This relationship is kept inactive (indicated by the dotted line) to prevent circular filter ambiguity with the `Branches` table, and can be activated dynamically in DAX measures using `USERELATIONSHIP()` when analyzing customer-level purchasing behavior.
 
-
+![Dashboard](Relatıonshıp.png)
