@@ -251,3 +251,7 @@ The following are the main areas where the analysis can support business improve
 
 * Use the executive dashboard to monitor important KPIs and identify changes in performance.
 * Maintain regular monitoring so management can recognize emerging problems early and respond before they negatively affect the business.
+
+## Conclusion
+
+This project demonstrates how restaurant business data can be transformed into meaningful insights through data cleaning, SQL analysis, data modelling, and Power BI visualization.By bringing together financial performance, customer behaviour, product analysis, branch comparisons, and operational insights, the dashboard provides restaurant management with a clearer understanding of business performance.Ultimately, the project demonstrates the value of data analytics in identifying business opportunities, addressing operational challenges, and supporting informed decision-making.
