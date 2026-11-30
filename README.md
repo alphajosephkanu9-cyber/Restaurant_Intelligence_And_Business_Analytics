@@ -64,3 +64,29 @@ To enable accurate multi-dimensional filtering across sales, customers, menu ite
 * **Customers to Orders (Inactive One-to-Many `1:*`):** Maps each customer (`Customer_ID`) to their order history. This relationship is kept inactive (indicated by the dotted line) to prevent circular filter ambiguity with the `Branches` table, and can be activated dynamically in DAX measures using `USERELATIONSHIP()` when analyzing customer-level purchasing behavior.
 
 ![Dashboard](Relatıonshıp.png)
+
+## Dashboard Development and Visualizations
+The final stage involved developing an interactive Power BI dashboard. The dashboard was organized into six dedicated pages, with each page focusing on a different aspect of restaurant performance. The objective was to make the information easy to understand while providing enough detail to support meaningful business decisions.
+
+## Page 1: Executive Overview
+This page provides management with a high-level understanding of the restaurant's overall performance.It brings together the most important business indicators in one place.
+## Key Performance Indicators:
+* Total Revenue
+* Gross Profit
+* Gross Profit Margin
+* Total Orders
+* Average Order Value
+* Order Completion Rate
+## Visualizations:
+* Revenue trends over time.
+* Revenue contribution by branch.
+* Revenue by product category.
+* Order status distribution.
+* Overall business performance indicators.
+## Business Questions Answered:
+* How is the restaurant performing overall?
+* Is revenue increasing or decreasing?
+* How much profit is the business generating?
+* Which branches contribute most to total revenue?
+* What is the overall order completion rate?
+
