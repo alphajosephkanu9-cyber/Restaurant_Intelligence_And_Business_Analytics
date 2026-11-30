@@ -29,3 +29,23 @@ The project uses structured restaurant business data covering four main areas:
 | **Branches / Stores** | Restaurant location information used to compare branch performance. |
 
 Each dataset provides a different perspective on the business, allowing information to be combined for more comprehensive analysis.
+
+## Data Transformation and Cleaning
+
+Before analysis, the datasets were inspected and prepared to improve data quality and reliability.
+
+* The preparation process included:
+
+* Checking missing values and duplicate records.
+
+* Standardizing inconsistent text and date formats.
+
+* Reviewing numerical values for inconsistencies.
+
+* Checking identifiers and relationships between datasets.
+
+* Validating sales, cost, discount, and profit calculations.
+
+* Preparing the data for SQL analysis and Power BI reporting.
+
+Original data was preserved while separate working copies were used for cleaning and transformation.
