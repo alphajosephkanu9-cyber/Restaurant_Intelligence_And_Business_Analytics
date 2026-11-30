@@ -16,3 +16,16 @@ Restaurant management needs a clear understanding of what drives business perfor
 * Are discounts improving sales without significantly reducing profitability?
 * Which areas of the business require attention?
 * The objective is to provide a consolidated view of business performance through data analysis and interactive reporting.
+
+ ## Data Sourcing and Dataset Description
+
+The project uses structured restaurant business data covering four main areas:
+
+| Dataset | Description |
+| :--- | :--- |
+| **Sales / Orders** | Transaction records, order dates, quantities, prices, discounts, costs, and profit. |
+| **Customers** | Customer information used to analyse purchasing frequency and retention. |
+| **Products** | Menu items and product categories used for sales and profitability analysis. |
+| **Branches / Stores** | Restaurant location information used to compare branch performance. |
+
+Each dataset provides a different perspective on the business, allowing information to be combined for more comprehensive analysis.
